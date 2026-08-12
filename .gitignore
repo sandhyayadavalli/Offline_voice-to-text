@@ -1,0 +1,27 @@
+# Your recordings and transcripts. These are real conversations — never publish them.
+transcripts/
+
+# The virtual environment: ~400 MB, and pyvenv.cfg / activate.bat hardcode the
+# absolute path it was built at (including the Windows username). Every machine
+# has to create its own with setup.bat.
+venv/
+.venv/
+env/
+
+# Per-machine settings: chosen audio device names, model size, gains.
+# Defaults live in config.py, so this regenerates on first run.
+settings.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
